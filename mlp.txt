@@ -1,0 +1,810 @@
+                                "Machine leaning in python"
+
+python
+
+python is the go to language for ML
+it is a high level language
+Interpreted → You don’t need to compile it, just run it directly.
+Object-Oriented → Supports classes and objects.
+Versatile → Used for web development, data science, AI/ML, automation, game development, scripting, and more.
+Cross-Platform → Runs on Windows, macOS, Linux, etc.
+
+python features
+
+Simple & Easy to Learn
+Interpreted Language
+Cross-Platform
+Free & Open Source
+Object-Oriented & Procedural
+Extensive Standard Library
+Dynamic Typing
+Portable & Embeddable
+Huge Community & Libraries
+Scalable & Extensible
+ 
+application
+
+machine learning
+web development
+games development
+data analytics
+ai
+cyber security
+deep learning
+automation
+iot
+
+comments
+
+it is part of code but it won't take any place in execution
+
+types
+
+single line
+      it is used to comment a single line use (#)
+multiline comment
+      it is used to comment more than one line use ('''   ''') or('''''   '''''')
+
+keywords
+
+Keywords are reserved words in Python.
+They have special meaning and are used to define the structure & syntax of programs.
+You cannot use keywords as variable names.
+ex :True, return, and, continue, for, lambda, try, as, def, from, while ect.....
+
+data types
+
+Data types in Python define the type of data a variable can store and the kind of operations that can be performed on it.
+
+Example:
+
+If a variable stores a number → it is of type int or float.
+If it stores text → it is of type str.
+If it stores multiple items → it could be list, tuple, or set.
+
+variables
+
+A variable is a name that stores a value in memory, which can be used and modified later in a program.
+
+valid variable declaration
+
+a=1
+A=3
+
+num = 1
+num_1 = 13
+_stu_name = bm
+
+multi_vatiable declaration
+
+a,b,c=23,34,56
+a=12,b=23,c=25
+
+Invalid Declarations
+
+1name = "Python"     # starts with number ❌
+student-name = "Ram" # contains '-' ❌
+total marks = 500    # contains space ❌
+for = 10             # 'for' is a keyword ❌
+
+input and output function
+
+Input → input() → to get user input
+Output → print() → to show data on screen
+
+ex: name = input("Enter your name: ")
+   print("Hello,", name)
+
+operation in python
+
+operators are special symbols that perform operations on variables and values
+
+ex:
+
+   a=3
+the '=' is operator
+the 'a' is operands
+
+types:
+
+Arithmetic Operators – Perform mathematical calculations
+
+     +   -   *   /   %   **   //
+
+Comparison (Relational) Operators – Compare values
+
+     ==   !=   >   <   >=   <=
+
+Logical Operators – Combine conditional statements
+
+         and   or   not
+
+Assignment Operators – Assign and update values
+
+   =   +=   -=   *=   /=   %=   **=   //=
+
+Bitwise Operators – Operate on binary numbers
+
+      &   |   ^   ~   <<   >>
+
+Membership Operators – Check presence in a sequence
+
+       in   not in
+
+Identity Operators – Compare objects (memory locations)
+
+           is   is not
+
+"Applicatons"
+
+jupyter notebook
+
+print() → Basic output
+
+# Single value
+print("Hello, Jupyter!")
+
+# Multiple values
+x = 10
+y = 20
+print("x =", x, "y =", y)
+
+# Using separators
+print("Python", "Jupyter", sep=" | ")
+
+# Custom end
+print("Hello", end=" ")
+print("World!")
+
+Direct expression → Automatic display in last line
+
+x = 100
+x  # This will display 100 in the output cell
+
+f-strings → Modern formatting
+name = "Bala"
+age = 21
+print(f"My name is {name} and I am {age} years old.")
+
+str.format() → Classic formatting
+ 
+      name = "Bala"
+      age = 21
+      print(f"My name is {name} and I am {age} years old.")
+
+conditional statements
+
+conditional statements are used to make decisions in program based on whether a condition is true or false
+
+if → execute if True
+Execute a block if the condition is True.
+Syntax:
+
+if condition:
+    # statement execute
+if-else → choose between True/False
+Definition: Choose between True or False block.
+Syntax:
+
+if condition:
+    # statement executed if True
+else:
+    # statement executed false
+if-elif-else → multiple conditions
+Definition: Multiple conditions.
+Syntax:
+
+if condition1:
+    # statement1 executed
+elif condition2:
+    # statement2 executed
+else:
+    # statement3 executed
+Nested if → if inside if
+
+   Definition: if inside another if.
+   Syntax:
+
+   if condition1:
+     if condition2:
+        # statement executed
+
+ex:if-else → choose between True/False
+
+  code:
+ 
+# Program to check if a number is odd or even
+
+# Take input from the user
+num = int(input("Enter a number: "))
+
+# Check if the number is even or odd
+if num % 2 == 0:
+    print(f"{num} is Even")
+else:
+    print(f"{num} is Odd")
+
+types of operators with definition and examples
+
+Arithmetic → math
+
+Comparison → compare values
+
+Logical → combine conditions
+
+Assignment → assign/update variables
+
+Bitwise → binary operations
+
+Membership → check existence
+
+Identity → check object identity
+
+
+
+1. Arithmetic Operators
+
+Definition: Perform basic math operations.
+
+Operator Meaning	Example	Output
++	Addition	5 + 3	8
+-	Subtraction	5 - 3	2
+*	Multiplication	5 * 3	15
+/	Division	5 / 2	2.5
+//	Floor Division	5 // 2	2
+%	Modulus	5 % 2	1
+**	Exponent	5 ** 2	25
+2. Comparison Operators
+
+Definition: Compare two values; return True or False.
+
+Operator Meaning	Example	Output
+==	Equal	        5 == 5	True
+!=	Not equal	5 != 3	True
+>	Greater than	5 > 3	True
+<	Less than	5 < 3	False
+>=	Greater or equal	5 >= 5	True
+<=	Less or equal	5 <= 3	False
+3. Logical Operators
+
+Definition: Combine conditional statements.
+
+Operator Meaning	       Example	       Output
+and	True if both True	(5>3) and (3<6)	True
+or	True if any True	(5>3) or (3>6)	True
+not	Reverse boolean	not     (5>3)	        False
+4. Assignment Operators
+
+Definition: Assign or update variable values.
+
+Operator	 Meaning	Example
+=	         Assign 	x = 5
++=	    Add & assign	x += 3 → x = x + 3
+-=	   Subtract & assign	x -= 2 → x = x - 3
+*=	 Multiply & assign	x *= 4 → x = x * 3
+/=	 Divide & assign	x /= 2 → x = x / 3
+%=	 Modulus & assign	x %= 3 → x = x % 3
+**=	  Power & assign	x **= 2 → x = x ** 3
+//=    Floor divide & assign	x //= 2 → x = x // 3
+5. Bitwise Operators
+
+Definition: Work on binary numbers.
+
+Operator   Meaning	Example	Output
+&	     AND	5 & 3	1
+`	     OR	        5`3     `5
+^	     XOR	5 ^ 3	6
+~	     NOT	~5	-6
+<<    Left shift	5 << 1	10
+>>    Right shift	5 >> 1	2
+6. Membership Operators
+
+Definition: Check if a value exists in a sequence.
+
+Operator Meaning	Example 	    Output
+in	Exists in	'a' in 'apple'	     True
+not in	Does not exist	'b' not in 'apple'   True
+7. Identity Operators
+
+Definition: Compare memory locations of two objects.
+
+Operator Meaning	Example	    Output
+is	Same object	x is y	    True/False
+is not	Not same object	x is not y  True/False
+
+loops
+
+loops in python are used to execute a block of code repeatedly until a certain condition is met python mainly provides two loops.
+
+1.for loops
+2.while loops
+
+ 	*optional
+3.nested loops
+
+for loop with sequence
+
+⦁	A loop is used to repeat a block of code multiple times.
+⦁	A for loop in Python is mainly used to iterate (go one by one) over a sequence such as:
+
+ 	List
+
+ 	Tuple
+
+ 	String
+
+ 	Range
+
+ 	set
+
+Syntax:
+
+ for variable in sequence:
+
+     # code block
+
+
+⦁	variable → takes each value from the sequence, one by one.
+⦁	sequence → collection of items (list, string, range, etc.).
+⦁	Indentation (space) is important in Python.
+
+Examples
+
+1. Loop with range()
+for i in range(5):
+    print(i)
+
+
+Output:
+
+0
+1
+2
+3
+4
+
+
+* Here range(5) generates numbers from 0 to 4.
+
+2. Loop through a list
+fruits = ["apple", "banana", "cherry"]
+
+for fruit in fruits:
+    print(fruit)
+
+
+Output:
+
+apple
+banana
+cherry
+
+ * Each element of the list is taken one by one.
+
+3. Loop through a string
+for char in "HELLO":
+    print(char)
+
+
+Output:
+
+H
+E
+L
+L
+O
+
+4. Loop with start & end (range)
+for i in range(2, 6):
+    print(i)
+
+
+Output:
+
+2
+3
+4
+5
+
+
+* range(2, 6) → starts at 2, ends before 6.
+
+Enumerate
+
+⦁	Normally, when you loop through a list (or any sequence), you only get the value.
+⦁	But sometimes you also want the index (position) of each value.
+⦁	enumerate() gives you both index and value in the loop.
+
+Syntax
+
+enumerate(sequence, start=0)
+
+
+sequence → list, tuple, string, etc.
+
+start → optional, the starting index (default is 0).
+
+Examples
+
+1. Simple List
+fruits = ["apple", "banana", "cherry"]
+
+for index, fruit in enumerate(fruits):
+    print(index, fruit)
+
+
+Output:
+
+0 apple
+1 banana
+2 cherry
+
+
+* Here enumerate() returns pairs like (0, "apple"), (1, "banana"), (2, "cherry").
+
+2. Start Index from 1
+fruits = ["apple", "banana", "cherry"]
+
+for index, fruit in enumerate(fruits, start=1):
+    print(index, fruit)
+
+
+Output:
+
+1 apple
+2 banana
+3 cherry
+
+
+* Now numbering starts at 1.
+
+3. With a String
+for i, char in enumerate("HELLO"):
+    print(i, char)
+
+
+Output:
+
+0 H
+1 E
+2 L
+3 L
+4 O
+
+4. Practical Use Case (Finding item with index)
+numbers = [10, 20, 30, 40, 50]
+
+for index, value in enumerate(numbers):
+    if value == 30:
+        print("Found 30 at index:", index)
+
+
+Output:
+
+Found 30 at index: 2
+
+
+Factorial of n
+
+⦁	The factorial of a positive integer n is the product of all positive integers from 1 to n.
+⦁	It is written as n! (read as "n factorial").
+
+Formula:
+
+n!=n×(n−1)×(n−2)×⋯×2×1
+
+Special case:
+
+0!=1
+
+Examples
+
+5!=5×4×3×2×1=120
+
+4!=4×3×2×1=24
+
+0!=1
+
+Python Example: Using Loop
+
+n = 5
+fact = 1
+
+for i in range(1, n+1):
+    fact *= i
+
+print("Factorial of", n, "is", fact)
+
+
+Output:
+
+Factorial of 5 is 120
+
+While loop
+
+⦁	A while loop in Python is used to repeat a block of code as long as a condition is True.
+⦁	Unlike a for loop (which runs a fixed number of times), a while loop keeps running until the condition becomes False.
+
+Syntax:
+
+while condition:
+    # code block
+
+
+⦁	condition → a boolean expression (True / False).
+⦁	The loop stops when the condition becomes False.
+
+Examples
+
+1. Simple Counting
+
+i = 1
+while i <= 5:
+    print(i)
+    i += 1
+
+
+Output:
+
+1
+2
+3
+4
+5
+
+
+* Here the loop continues as long as i <= 5.
+
+2. Infinite Loop (careful)
+
+while True:
+    print("This will run forever!")
+
+
+* Runs endlessly because the condition is always True. (We usually add a break inside to stop it.)
+
+3. Using break
+
+i = 1
+while i <= 10:
+    print(i)
+    if i == 5:
+        break
+    i += 1
+
+
+Output:
+
+1
+2
+3
+4
+5
+
+
+* Loop stops when i == 5 because of break.
+
+4. Using continue
+
+i = 0
+while i < 5:
+    i += 1
+    if i == 3:
+        continue
+    print(i)
+
+Output:
+
+1
+2
+4
+5
+
+* continue skips printing when i == 3.
+
+5. While loop with else
+
+i = 1
+while i <= 3:
+    print(i)
+    i += 1
+else:
+    print("Loop finished!")
+
+Output:
+
+1
+2
+3
+Loop finished!
+
+* The else part runs only if the loop ends normally (not by break).
+
+6.while loop using fibonnoci
+
+Program: Fibonacci Series using while loop
+
+n = int(input("Enter how many terms: "))
+
+a, b = 0, 1   # first two terms
+count = 0
+
+while count < n:
+    print(a, end=" ")
+    a, b = b, a + b   # update values
+    count += 1
+
+Example Run
+
+If input is 7:
+
+Enter how many terms: 7
+0 1 1 2 3 5 8
+
+7.while loop program for number table
+
+i = 1
+while i <= 10:  # Rows
+    j = 1
+    while j <= 10:  # Columns
+        print(i * j, end="\t")  # Tab for spacing
+        j += 1
+    print()  # Newline after each row
+    i += 1
+
+Output:
+
+1	2	3	4	5	6	7	8	9	10
+2	4	6	8	10	12	14	16	18	20
+3	6	9	12	15	18	21	24	27	30
+4	8	12	16	20	24	28	32	36	40
+5	10	15	20	25	30	35	40	45	50
+6	12	18	24	30	36	42	48	54	60
+7	14	21	28	35	42	49	56	63	70
+8	16	24	32	40	48	56	64	72	80
+9	18	27	36	45	54	63	72	81	90
+10	20	30	40	50	60	70	80	90	100
+
+
+while loop inside for loop
+
+A for loop inside a while loop (or vice versa) is called nested looping. It allows you to perform repeated operations where one loop runs inside another. Each loop has its own purpose:
+
+⦁	for loop: Runs a known number of times (fixed iteration).
+⦁	while loop: Runs until a condition becomes False (unknown number of iterations).
+
+When you combine them, you can create more flexible loops.
+
+Example 1: while loop inside for loop
+
+for i in range(1, 4):  # Outer loop: runs 3 times
+    print(f"Outer loop iteration {i}")
+ 
+    j = 1  # Initialize inner loop variable
+    while j <= 2:  # Inner while loop runs until j > 2
+        print(f"  Inner loop iteration {j}")
+        j += 1
+
+
+Output:
+
+Outer loop iteration 1
+  Inner loop iteration 1
+  Inner loop iteration 2
+Outer loop iteration 2
+  Inner loop iteration 1
+  Inner loop iteration 2
+Outer loop iteration 3
+  Inner loop iteration 1
+  Inner loop iteration 2
+
+
+Explanation:
+
+The for loop runs 3 times (i = 1, 2, 3).
+
+For each iteration of i, the while loop runs 2 times (j = 1, 2).
+
+j += 1 increments j, eventually breaking the while loop.
+
+Example 2: Printing a number table using while inside for
+
+for i in range(1, 6):  # 1 to 5
+    j = 1
+    while j <= 5:  # 1 to 5
+        print(i * j, end="\t")  # print table row
+        j += 1
+    print()  # new line after each row
+
+
+Output:
+
+1	2	3	4	5
+2	4	6	8	10
+3	6	9	12	15
+4	8	12	16	20
+5	10	15	20	25
+
+
+Explanation:
+
+The for loop controls the rows.
+
+The while loop controls the columns.
+
+This combination creates a multiplication table.
+
+
+for loop inside while loop
+
+This is another type of nested loop, where:
+
+The while loop is the outer loop — it runs until a condition becomes False.
+
+The for loop is the inner loop — it runs a fixed number of times each time the while loop iterates.
+
+Example 1: Basic for loop inside while loop
+
+count = 1  # Outer loop variable
+
+while count <= 3:  # Outer while loop
+    print(f"While loop iteration {count}")
+ 
+    for i in range(1, 4):  # Inner for loop
+        print(f"  For loop iteration {i}")
+ 
+    count += 1  # Increment while loop variable
+
+
+Output:
+
+While loop iteration 1
+  For loop iteration 1
+  For loop iteration 2
+  For loop iteration 3
+While loop iteration 2
+  For loop iteration 1
+  For loop iteration 2
+  For loop iteration 3
+While loop iteration 3
+  For loop iteration 1
+  For loop iteration 2
+  For loop iteration 3
+
+
+Explanation:
+
+while count <= 3 is the outer loop — it runs 3 times.
+
+Inside the while loop, the for loop runs 3 times each iteration.
+
+Each while iteration resets the for loop.
+
+Example 2: Printing a half-pyramid using for inside while
+
+n = 1
+rows = 5
+
+while n <= rows:
+    for i in range(1, n + 1):
+        print("*", end="")
+    print()  # new line after each row
+    n += 1
+
+
+Output:
+
+*
+**
+***
+****
+*****
+
+
+Explanation:
+
+Outer while loop controls number of rows.
+
+Inner for loop prints stars in each row.
+
+Each time the while loop increments n, the for loop prints more stars.
